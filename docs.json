@@ -1,0 +1,69 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "LocalStack Docs Improvement",
+  "colors": {
+    "primary": "#0D9373",
+    "light": "#07C983",
+    "dark": "#0D9373"
+  },
+  "favicon": "/favicon.ico",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Rohan170603/localstack-docs-improvement"
+      },
+      {
+        "label": "Original Docs",
+        "href": "https://docs.localstack.cloud/aws/getting-started/installation/"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "View Original",
+      "href": "https://docs.localstack.cloud/aws/getting-started/installation/"
+    }
+  },
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      }
+      
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Home",
+          "href": "/",
+          "icon": "house"
+        },
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/Rohan170603/localstack-docs-improvement",
+          "icon": "github"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Rohan170603/localstack-docs-improvement"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view"
+    ]
+  }
+}
